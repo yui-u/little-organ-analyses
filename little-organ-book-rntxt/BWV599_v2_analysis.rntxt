@@ -1,0 +1,16 @@
+Composer: Bach, Johann Sebastian
+Title: BWV599
+Analyst: Little Organ Book Dataset. Please refer https://github.com/yui-u/little-organ-analyses
+Note: version 2.0
+
+Time Signature: 4/4
+m1 a: i b3.0 V/V b4.0 i/V
+m2 V/V b2.0 V b2.5 i b3.0 V b3.5 iio b4.0 V
+m3 i b4.0 i C: vi
+m4 ii b1.75 V b2.0 I b2.5 IV b3.0 ii b3.5 V b4.0 I F: V
+m5 I b4.0 vi C: ii b4.5 V
+m6 I a: III b1.75 V b2.0 VI b3.0 V b3.5 iv b4.0 V
+m7 i b3.0 VI b3.5 iv
+m8 V/V b2.0 i/V b3.0 V/V b4.0 V b4.5 i
+m9 iio b2.0 v b3.0 V/iv b4.0 iv
+m10 I

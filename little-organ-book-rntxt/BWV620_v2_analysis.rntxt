@@ -1,0 +1,31 @@
+Composer: Bach, Johann Sebastian
+Title: BWV620
+Analyst: Little Organ Book Dataset. Please refer https://github.com/yui-u/little-organ-analyses
+Note: version 2.0
+
+Time Signature: 4/4
+m1 a: i b3.0 V
+m2 V b2.0 i b3.0 IV b3.5 V b4.0 i b4.25 e: iio
+m3 V b3.5 i b4.0 iio b4.5 d: i
+m4 V b1.5 a: V/V b2.0 V b3.0 i
+m5 iio b2.0 V b3.0 IV b3.5 V b4.0 i
+m6 iio b2.0 V b3.0 IV b3.5 V b4.0 i
+m7 iio b2.0 V b3.0 i
+m8 i b1.5 V/iv b2.0 iio b2.5 V b3.0 i
+m9 d: IV b1.5 V b2.0 i b3.0 iio b4.0 V
+m10 I b1.5 i b2.0 V b2.5 V/iv b3.0 IV b3.5 iv b4.0 V
+m11 i b3.0 iio b4.0 V
+m12 i b3.0 V
+m13 V
+m14 i b3.0 G: IV b4.0 V
+m15 I b2.0 V b3.0 I b4.0 V
+m16 iii b1.5 I b2.0 IV b3.0 V
+m17 a: iio b2.0 V b4.0 i
+m18 V/V b2.0 V b2.5 v b3.0 IV b3.5 VI b4.0 i
+m19 i b1.5 V/iv b2.0 iio b2.5 V b3.0 i
+m20 d: IV b1.5 V b2.0 i b3.0 iio b4.0 V
+m21 I b1.5 i b2.0 V b2.5 V/iv b3.0 IV b3.5 iv b4.0 V
+m22 i b2.0 iio b2.5 V b2.75 V/iv b3.0 iio b4.0 V
+m23 V b3.0 i a: iv b4.0 iio
+m24 V
+m25 V/V b3.0 V
