@@ -91,6 +91,8 @@ these were checked and corrected manually after conversion.
 
 [PDF](little-organ-book-pdf) (* converted from MusicXML)
 
+## Funding
+This dataset was created with support from JSPS KAKENHI Grant Number 16H01744.
 
 ## Copyright / Licence
 © Les Éditions Outremontaises 2008 (Source of original PDF)
