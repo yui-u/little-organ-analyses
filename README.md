@@ -84,6 +84,15 @@ so that chords are composed of notes within the scale.
 However, due to ambiguity in the II and VII intervals of minor keys,
 these were checked and corrected manually after conversion.
 
+### Revision Note (v2r1)
+
+A minor revision was applied to the .rntxt analysis of BWV621 only.
+In measures m0–m2, the symbol "NC" is used to indicate modal or non-functional
+harmony where functional Roman numeral analysis is not applicable.
+This revision affects only the .rntxt file; the MusicXML and PDF files remain unchanged.
+The revised file is provided as BWV621_v2r1_analysis.rntxt, while the original
+BWV621_v2_analysis.rntxt is retained for reproducibility.
+
 ## Data
 [MusicXML](little-organ-book-mxl)
 
